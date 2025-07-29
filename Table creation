@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>assignment.table</title>
+  </head>
+  <body>
+    <h1>assignment</h1>
+    <table border="2" height="200" width="300" cellspacing="5" cellpadding="10">
+      <tr>
+        <th>Character image</th>
+        <th>Name</th>
+        <th>Known for</th>
+      </tr>
+      <tr>
+        <td>
+          <marquee behavior="" direction="up">
+            <img
+              src="https://media.tenor.com/9YXOtKc6D4sAAAAM/tom-eye-tom-and-jerry.gif"
+              alt=""
+            />
+          </marquee>
+        </td>
+        <td>Tom</td>
+        <td>
+          <ul>
+            <li>chasing jerry</li>
+            <li>loves milk</li>
+            <li>gets tricked by jerry</li>
+          </ul>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <marquee behavior="" direction="up">
+            <img
+              src="https://media.tenor.com/yipW0XdmrMkAAAAm/shin-chan-kiss-my-ass.webp"
+              alt=""
+            />
+          </marquee>
+        </td>
+        <td>Jerry</td>
+        <td>
+          <ul type="circle">
+            <li>loves his fam</li>
+            <li>eats more</li>
+            <li>stress free fellow</li>
+          </ul>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <marquee behavior="" direction="up">
+            <img
+              src="https://media.tenor.com/AfYXels3W9EAAAAm/waal-boyss-awall.webp"
+              alt=""
+            />
+          </marquee>
+        </td>
+        <td>Doremon</td>
+        <td>
+          <ol type="1">
+            <li>Gadget pocket</li>
+            <li>loves dorayoka</li>
+            <li>Helps Nobita</li>
+          </ol>
+        </td>
+      </tr>
+    </table>
+  </body>
+</html>
